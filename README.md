@@ -1,2 +1,5 @@
-# codeaibc-saniakhanswati-sanora-jewellery-website
-sanora-jewellery-website by Sk Swati
+# sanora-jewellery-website
+
+Built by **Sk Swati** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/saniakhanswati/sanora-jewellery-website/
